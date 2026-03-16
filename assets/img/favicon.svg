@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f9eff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景圓角方塊 -->
+  <rect width="32" height="32" rx="7" fill="url(#g)"/>
+  <!-- iP 文字 -->
+  <text x="16" y="22" font-family="monospace" font-weight="700" font-size="14"
+        fill="white" text-anchor="middle" letter-spacing="-0.5">iP</text>
+  <!-- 右下角綠點 -->
+  <circle cx="27" cy="27" r="4" fill="#34d058"/>
+  <circle cx="27" cy="27" r="3" fill="#34d058" stroke="#0a0e17" stroke-width="1.5"/>
+</svg>
