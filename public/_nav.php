@@ -21,6 +21,10 @@ $navName = $_SESSION['display_name'] ?? '';
 
     <!-- 桌機版按鈕（> 640px 顯示）-->
     <div class="nav-actions">
+        <a href="practice.php?mode=single&p=1"
+            class="btn btn-sm <?= $currentPage === 'practice' ? 'nav-btn-active' : 'btn-learning' ?>">
+            🏋️ 練習
+        </a>
         <a href="learning.php"
             class="btn btn-sm <?= $currentPage === 'learning' ? 'nav-btn-active' : 'btn-learning' ?>">
             📚 教學資源
@@ -51,6 +55,10 @@ $navName = $_SESSION['display_name'] ?? '';
     <a href="index.php" class="btn btn-sm <?= $currentPage === 'home' ? 'nav-btn-active' : 'btn-learning' ?>"
         onclick="closeNav()">
         🏠 首頁
+    </a>
+    <a href="practice.php?mode=single&p=1"
+        class="btn btn-sm <?= $currentPage === 'practice' ? 'nav-btn-active' : 'btn-learning' ?>" onclick="closeNav()">
+        🏋️ 練習模式
     </a>
     <a href="learning.php" class="btn btn-sm <?= $currentPage === 'learning' ? 'nav-btn-active' : 'btn-learning' ?>"
         onclick="closeNav()">
